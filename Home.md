@@ -1,0 +1,4 @@
+Welcome to the Which-seats-vendors-is-the-best-according-to-the-price- wiki!
+
+
+![image](https://user-images.githubusercontent.com/102489039/161345688-f193f611-be84-4578-884b-bced34f3cdf1.png)
